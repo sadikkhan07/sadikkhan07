@@ -1,23 +1,17 @@
-<div align="center">
-  <img
-    src="assets/demon-slayer-banner.png"
-    width="100%"
-    alt="Demon Slayer inspired banner"
-  />
-</div>
-# ⚔️ SADIK KHAN | DEMON SLAYER CORPS
-
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050505,40:450000,100:FF4500&height=200&section=header&text=SADIK%20KHAN&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=鬼%20殺%20隊%20%7C%20CODE%20HASHIRA&descAlignY=60&descSize=17" width="100%"/>
+<img src="assets/demon-slayer-banner.png" width="100%" alt="Demon Slayer inspired background"/>
 
-### ⚔️ 鬼殺隊 — DEMON SLAYER CORPS
+<br/>
 
-*「心を燃やせ」 — Set your heart ablaze.*
+# ⚔️ SADIK KHAN
 
-[![GitHub](https://img.shields.io/badge/GITHUB-sadikkhan07-111111?style=for-the-badge&logo=github)](https://github.com/sadikkhan07)
-![Views](https://komarev.com/ghpvc/?username=sadikkhan07&style=for-the-badge&color=8B0000)
+### `THE DEVELOPER CORPS`
+
+*「Set your heart ablaze.」*
+
+[![GitHub](https://img.shields.io/badge/GitHub-sadikkhan07-111111?style=for-the-badge&logo=github)](https://github.com/sadikkhan07)
 
 </div>
 
@@ -25,149 +19,83 @@
 
 <div align="center">
 
-## 🌊 水の呼吸 — WATER BREATHING
+## 🔴 THE JOURNEY BEGINS
 
-**壱ノ型 · 水面斬り**
+**A developer sharpening his skills, one project at a time.**
 
-```text
-       ≋≋≋≋≋≋≋≋≋≋≋≋≋≋≋
-    ≋≋                   ≋≋
-  ≋≋     FLOW LIKE WATER    ≋≋
-    ≋≋                   ≋≋
-       ≋≋≋≋≋≋≋≋≋≋≋≋≋≋≋
-```
-
-`~` `≈` `≋` `〜` `〰` `🌊`
-
----
-
-## 🌪️ 風の呼吸 — WIND BREATHING
-
-**壱ノ型 · 塵旋風・削ぎ**
-
-```text
-  >>>>>>>>>>>>>>>>>>>>>>>>
-      >>>>>>>>>>>>>>>>
-          >>>>>>>>
-      >>>>>>>>>>>>>>>>
-  >>>>>>>>>>>>>>>>>>>>>>>>
-```
-
-`༄` `࿐` `➤` `»` `⟿` `🌪️`
-
----
-
-## 🪨 岩の呼吸 — STONE BREATHING
-
-**壱ノ型 · 蛇紋岩・双極**
-
-```text
-  ████████████████████████
-  ██                    ██
-  ██   UNBREAKABLE WILL  ██
-  ██                    ██
-  ████████████████████████
-```
-
-`◆` `◇` `◈` `▰` `◉` `🪨`
-
----
-
-## 🐍 蛇の呼吸 — SERPENT BREATHING
-
-**壱ノ型 · 委蛇斬り**
-
-```text
-       ~~~~~~~
-   ~~~        ~~~
-  ~              ~
-   ~~~        ~~~
-       ~~~~~~~
-```
-
-`〰` `∿` `∽` `〜` `🐍`
+Building experiences. Breaking limits. Creating something different.
 
 </div>
 
 ---
 
-## 🩸 THE SLAYER
-
-```yaml
-Name: Sadik Khan
-Username: sadikkhan07
-Corps: Demon Slayer Corps
-Rank: Future Hashira
-Breathing Style: Code Breathing
-Role: Aspiring Full-Stack Developer
-Current Mission: WryxHub
-```
-
-I'm Sadik, a developer who loves building creative digital experiences.
-
-Every bug is a demon. Every project is a mission. Every line of code makes me stronger.
-
----
-
-## 🏯 THE HASHIRA I ADMIRE
-
-| Hashira | Breathing Style | Inspiration |
-|---|---|---|
-| 🪨 Gyomei Himejima | Stone | Strength |
-| 🐍 Obanai Iguro | Serpent | Precision |
-| 🌪️ Sanemi Shinazugawa | Wind | Determination |
-
----
-
-## ⚔️ MY ARSENAL
+## 🌊 BREATHING STYLES — TECH STACK
 
 <div align="center">
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+### Water Breathing
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react" />
+
+### Thunder Breathing
+<img src="https://skillicons.dev/icons?i=nodejs,express,vite" />
+
+### Stone Breathing
+<img src="https://skillicons.dev/icons?i=python,java,c,cpp" />
+
+### Mist Breathing
+<img src="https://skillicons.dev/icons?i=git,github,vscode,docker" />
 
 </div>
 
 ---
 
-## 🔥 CURRENT MISSIONS
+## ⚔️ CURRENT MISSION
 
-- ⚔️ Building WryxHub.
-- 🌊 Learning full-stack development.
-- 🌪️ Exploring modern web technologies.
-- 🪨 Improving my programming skills.
-- 🐍 Creating something extraordinary.
+- 🔥 Developing **WryxHub**
+- ⚡ Improving full-stack development skills
+- 🌊 Learning backend architecture and databases
+- 🛠️ Building practical projects
+- 🎯 Becoming a better developer every day
 
 ---
 
-## 📊 SLAYER STATISTICS
+## 🩸 GITHUB BATTLE RECORD
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=sadikkhan07&show_icons=true&theme=dark&bg_color=090909&title_color=FF4500&icon_color=FF4500&text_color=ffffff&hide_border=true" height="165"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=sadikkhan07&show_icons=true&theme=transparent&hide_border=true&title_color=ff3b3b&icon_color=ff3b3b&text_color=ffffff&bg_color=0d1117" />
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=sadikkhan07&theme=dark&background=090909&ring=FF4500&fire=FF4500&currStreakLabel=FF4500&hide_border=true" height="165"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sadikkhan07&layout=compact&theme=transparent&hide_border=true&title_color=ff3b3b&text_color=ffffff&bg_color=0d1117" />
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sadikkhan07&layout=compact&theme=dark&bg_color=090909&title_color=FF4500&text_color=ffffff&hide_border=true"/>
+<img width="95%" src="https://streak-stats.demolab.com?user=sadikkhan07&theme=dark&hide_border=true&background=0D1117&ring=ff3b3b&fire=ff3b3b&currStreakLabel=ff3b3b" />
 
 </div>
 
 ---
 
-## 📡 FIND ME IN THE CORPS
+## 🔥 THE HASHIRA MINDSET
 
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)](https://github.com/sadikkhan07)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/YOUR_INSTAGRAM)
-[![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/users/YOUR_DISCORD_ID)
+| Breathing Style | Philosophy |
+|:---:|:---|
+| 🌊 Water | Adapt and overcome |
+| ⚡ Thunder | Speed and precision |
+| 🪨 Stone | Strength and consistency |
+| 🌪️ Wind | Never stop moving |
+| 🐍 Serpent | Think differently |
+
+</div>
+
+---
+
+## 🏯 CONNECT WITH ME
+
+<div align="center">
+
+[![GitHub](https://img.shields.io/badge/GitHub-111111?style=for-the-badge&logo=github)](https://github.com/sadikkhan07)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](YOUR_INSTAGRAM_URL)
+[![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](YOUR_DISCORD_URL)
 
 </div>
 
@@ -175,18 +103,10 @@ Every bug is a demon. Every project is a mission. Every line of code makes me st
 
 <div align="center">
 
-### 🔥 SET YOUR HEART ABLAZE
+### 🔴「No matter how hard the journey gets, never give up.」
 
-```text
-       ⚔️  DEMON SLAYER CORPS  ⚔️
+**THANK YOU FOR VISITING MY PROFILE**
 
-          水  •  風  •  岩  •  蛇
-
-       THE TRAINING NEVER ENDS.
-```
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF4500,50:7B1113,100:050505&height=120&section=footer" width="100%"/>
-
-**Made with ❤️ by Sadik Khan**
+<img src="https://komarev.com/ghpvc/?username=sadikkhan07&style=for-the-badge&color=8b0000" alt="Profile views"/>
 
 </div>
