@@ -1,4 +1,12 @@
+<div align="center">
+  <img
+    src="assets/demon-slayer-banner.png"
+    width="100%"
+    alt="Demon Slayer inspired banner"
+  />
+</div>
 # ⚔️ SADIK KHAN | DEMON SLAYER CORPS
+
 
 <div align="center">
 
