@@ -1,7 +1,7 @@
 
 <div align="center">
 
-<img src="assets/demon-slayer-banner.png" width="100%" alt="Demon Slayer inspired background"/>
+<img src="assets/57f815d6-244c-4aeb-afb5-a4600250fec6.png" width="100%" alt="Demon Slayer inspired background"/>
 
 <br/>
 
